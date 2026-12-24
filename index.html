@@ -1,165 +1,63 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Página de prueba de CREE para validar el despliegue automático desde GitHub hacia Hostinger." />
-  <title>CREE — Prueba de Despliegue GitHub → Hostinger</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#" class="brand" aria-label="CREE Inicio">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span>CREE</span>
-      </a>
-      <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#flujo">Flujo</a>
-        <a href="#verificacion">Verificación</a>
-        <span class="version-pill" id="deploy-version">v1.0.0</span>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="status-badge">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Despliegue automático listo para probar</span>
-          </div>
-          <h1>
-            Tu pipeline de
-            <span class="accent">GitHub a Hostinger</span>
-            está en línea.
-          </h1>
-          <p class="hero-lead">
-            Landing page estática de prueba (HTML, CSS y JS sin paso de compilación) pensada para confirmar que cada <code>git push</code> se refleje automáticamente en tu servidor de Hostinger.
-          </p>
-          <div class="hero-actions">
-            <button type="button" class="btn btn-primary" id="test-js-btn">
-              Probar interacción JS
-            </button>
-            <a href="#flujo" class="btn btn-secondary">Ver flujo de despliegue</a>
-          </div>
-          <p class="js-feedback" id="js-feedback" aria-live="polite"></p>
-        </div>
-
-        <aside class="deploy-card" aria-label="Detalles de la versión de prueba">
-          <div class="card-header">
-            <span class="card-title">Estado del despliegue</span>
-            <span class="mono-tag">static</span>
-          </div>
-          <dl class="deploy-meta">
-            <div>
-              <dt>Proyecto</dt>
-              <dd>CREE (Landing de prueba)</dd>
-            </div>
-            <div>
-              <dt>Versión actual</dt>
-              <dd><code>v1.0.0</code></dd>
-            </div>
-            <div>
-              <dt>Mensaje de prueba</dt>
-              <dd id="deploy-message">Primer despliegue inicial desde GitHub.</dd>
-            </div>
-            <div>
-              <dt>Rama esperada</dt>
-              <dd><code>main</code></dd>
-            </div>
-            <div>
-              <dt>Hora del navegador</dt>
-              <dd id="client-time">—</dd>
-            </div>
-          </dl>
-          <p class="card-hint">
-            Tip: para comprobar el auto-despliegue, cambia <code>v1.0.0</code> por <code>v1.0.1</code> en <code>index.html</code>, haz commit y push.
-          </p>
-        </aside>
+<!doctype html>
+<html lang="es-EC">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#007A7A" />
+    <meta name="description" content="CREE conecta personas con formación, comunidad y oportunidades para aprender, emprender, trabajar, servir y crecer en Ecuador." />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_EC" />
+    <meta property="og:title" content="CREE | Todo es posible" />
+    <meta property="og:description" content="Una comunidad de oportunidades para aprender, emprender, trabajar, servir y crecer." />
+    <title>CREE | Todo es posible</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Organization","name":"CREE TODO ES POSIBLE S.A.S.","alternateName":"CREE","slogan":"Todo es posible","description":"Comunidad de oportunidades orientada a empleo, emprendimiento, formación, desarrollo humano y entretenimiento educativo en Ecuador.","areaServed":"Ecuador"}
+    </script>
+  </head>
+  <body>
+    <div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+    <a class="skip-link" href="#contenido">Ir al contenido principal</a>
+    <aside class="preview-note" aria-label="Nota de versión de maqueta"><div class="page-shell preview-note__inner"><span class="preview-note__dot" aria-hidden="true"></span><p><strong>Maqueta institucional.</strong> Valide precios, testimonios, fotografías, datos y bases promocionales antes de publicar.</p></div></aside>
+    <header class="site-header" data-header>
+      <div class="page-shell site-header__inner">
+        <a class="brand" href="index.html" aria-label="CREE, volver al inicio"><span class="brand__word">cree</span><span class="brand__tagline">Todo es posible</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span class="sr-only">Abrir menú</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal" data-menu>
+          <a href="index.html" aria-current="page">Inicio</a><a href="nosotros.html">Nosotros</a><a href="comunidad.html">Comunidad</a><a href="talleres.html">Talleres</a><a href="ferias.html">Ferias</a><a href="sorteos.html">Sorteos</a><a href="triunfadores.html">TRIUNFADORES</a><a class="nav-action" href="hablemos.html">Hablemos</a>
+        </nav>
       </div>
-    </section>
-
-    <section class="section" id="flujo">
-      <div class="container">
-        <div class="section-head">
-          <h2>Flujo de conexión</h2>
-          <p>Tres pasos simples entre tu carpeta local y el dominio publicado en Hostinger.</p>
+    </header>
+    <main id="contenido">
+      <section class="hero-home" aria-labelledby="hero-title">
+        <div class="page-shell hero-home__layout">
+          <div class="hero-home__copy reveal">
+            <p class="eyebrow"><span></span> Comunidad de oportunidades</p>
+            <h1 id="hero-title">El lugar donde el propósito encuentra un camino.</h1>
+            <p class="hero-home__lead">CREE conecta personas con formación, comunidad y oportunidades para aprender, emprender, trabajar, servir y crecer.</p>
+            <div class="button-row"><a class="button button--primary button--pulse" data-magnetic href="talleres.html">Explorar talleres</a><a class="button button--ghost" href="nosotros.html">Conoce más sobre NOSOTROS</a></div>
+          </div>
+          <div class="hero-kinetic reveal" aria-label="CREE: Creatividad, Raíces, Entretenimiento y Edificación">
+            <div class="hero-kinetic__grid" aria-hidden="true"></div><div class="hero-kinetic__orb hero-kinetic__orb--yellow" aria-hidden="true"></div><div class="hero-kinetic__orb hero-kinetic__orb--turquoise" aria-hidden="true"></div>
+            <div class="hero-kinetic__paper"><strong>Todo es posible cuando existe un propósito compartido.</strong><span>La esencia de CREE</span></div>
+            <div class="hero-kinetic__monogram" aria-hidden="true"><span>C</span><span>R</span><span>E</span><span>E</span></div><div class="hero-kinetic__line" aria-hidden="true"></div>
+          </div>
         </div>
-
-        <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">01</span>
-            <h3>Carpeta local</h3>
-            <p>Edita <code>index.html</code>, <code>styles.css</code> o <code>script.js</code> dentro de la carpeta <code>CREE</code> y guarda tus cambios.</p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">02</span>
-            <h3>Push a GitHub</h3>
-            <p>Registra el cambio con <code>git commit</code> y súbelo a la rama <code>main</code> de tu repositorio en GitHub.</p>
-          </article>
-
-          <article class="step-card">
-            <span class="step-num">03</span>
-            <h3>Hostinger</h3>
-            <p>Con Git / Webhook configurado en hPanel, Hostinger descarga el último commit y actualiza el sitio automáticamente.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="verificacion">
-      <div class="container check-layout">
-        <div>
-          <h2>Checklist rápido de prueba</h2>
-          <p class="check-intro">
-            Marca cada paso conforme configures la integración para asegurarte de que no falte nada.
-          </p>
-          <button type="button" class="btn btn-ghost" id="reset-checks-btn">Reiniciar checklist</button>
-        </div>
-
-        <ul class="checklist" id="checklist">
-          <li>
-            <label>
-              <input type="checkbox" data-check="repo" />
-              <span>Repositorio creado en GitHub (público o con deploy key).</span>
-            </label>
-          </li>
-          <li>
-            <label>
-              <input type="checkbox" data-check="push" />
-              <span>Primer <code>git push -u origin main</code> completado.</span>
-            </label>
-          </li>
-          <li>
-            <label>
-              <input type="checkbox" data-check="hostinger" />
-              <span>Repositorio conectado en Hostinger (Avanzado → Git).</span>
-            </label>
-          </li>
-          <li>
-            <label>
-              <input type="checkbox" data-check="autodeploy" />
-              <span>Auto-despliegue / Webhook activado y probado con un segundo commit.</span>
-            </label>
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© <span id="year">2026</span> CREE — Entorno de prueba</span>
-      <span class="footer-note">HTML + CSS + JS puro · Sin dependencias de build</span>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+      </section>
+      <section class="home-statement" aria-label="Declaración institucional"><div class="page-shell home-statement__inner reveal"><p class="home-statement__label">CREE</p><p class="home-statement__text">Conectamos personas con oportunidades <em>para transformar posibilidades en avances reales.</em></p></div></section>
+      <section class="section section--white" aria-labelledby="rutas-title"><div class="page-shell"><div class="section-heading section-heading--split reveal"><div><p class="eyebrow"><span></span> Rutas para avanzar</p><h2 id="rutas-title">Cada camino tiene su propio espacio.</h2></div><p>Explora CREE por temas y llega a información clara, útil y pensada para cada momento.</p></div><div class="route-grid">
+        <a class="route-card reveal" href="talleres.html"><span class="route-card__eyebrow">Formación</span><h3>Aprende y prepárate.</h3><p>Herramientas para empleo y emprendimiento con aplicación real.</p><span class="route-card__line" aria-hidden="true"></span></a>
+        <a class="route-card route-card--yellow reveal" href="ferias.html"><span class="route-card__eyebrow">Oportunidades</span><h3>Participa y hazte visible.</h3><p>Ferias, convocatorias y espacios que acercan talento e ideas.</p><span class="route-card__line" aria-hidden="true"></span></a>
+        <a class="route-card route-card--turquoise reveal" href="sorteos.html"><span class="route-card__eyebrow">Sorteos</span><h3>Participa con transparencia.</h3><p>Conoce las condiciones, etapas y canales oficiales de cada evento.</p><span class="route-card__line" aria-hidden="true"></span></a>
+      </div></div></section>
+      <section class="home-triumph" aria-labelledby="triumph-preview-title"><div class="page-shell home-triumph__layout"><div class="reveal"><p class="eyebrow eyebrow--light"><span></span> Próximamente</p><h2 id="triumph-preview-title">TRIUNFADORES</h2><p>Un juego de mesa en desarrollo para aprender, conversar, liderar y construir en equipo. Una experiencia de entretenimiento educativo con propósito.</p><a class="button button--yellow" href="triunfadores.html">Descubrir el proyecto</a></div><div class="mini-game reveal" aria-hidden="true"><span>TRIUNFA<br />DORES</span><small>JUEGO DE MESA</small></div></div></section>
+      <section class="section home-contact" aria-labelledby="home-contact-title"><div class="page-shell home-contact__card reveal"><div><p class="eyebrow"><span></span> Hablemos</p><h2 id="home-contact-title">Una conversación puede ser el inicio de algo importante.</h2></div><div class="home-contact__actions"><a class="button button--primary button--pulse" data-magnetic href="hablemos.html">Quiero conversar con CREE</a><p>Escríbenos sobre talleres, ferias, comunidad o alianzas.</p></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="page-shell site-footer__top"><a class="brand brand--footer" href="index.html" aria-label="CREE, volver al inicio"><span class="brand__word">cree</span><span class="brand__tagline">Todo es posible</span></a><p>Comunidad, formación, oportunidades y propósito.</p></div><div class="page-shell site-footer__bottom"><p>© <span data-current-year></span> CREE TODO ES POSIBLE S.A.S. <span class="footer-note">Razón social y datos legales por confirmar antes de publicación.</span></p><div><a href="hablemos.html">Contacto</a><a href="talleres.html#bases-promocionales">Bases promocionales</a></div></div></footer>
+    <script src="script.js" defer></script>
+  </body>
 </html>

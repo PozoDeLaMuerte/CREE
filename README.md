@@ -1,16 +1,46 @@
-# CREE — Landing page de prueba (GitHub → Hostinger)
+# CREE - sitio institucional multipágina
 
-Página estática simple (HTML, CSS y JS puro, sin paso de build) para probar la conexión y el despliegue automático entre GitHub y Hostinger.
+Esta entrega es una maqueta estática, responsive y multipágina con HTML, CSS y JavaScript sin dependencias de interfaz. Se diseñó como base para la futura web institucional de CREE.
 
-## Estructura
+## Abrir la web
 
-- `index.html`: página principal (incluye la versión visible `v1.0.0` para validar actualizaciones).
-- `styles.css`: estilos responsivos.
-- `script.js`: reloj en el navegador, prueba rápida de JavaScript y checklist guardado en `localStorage`.
+Abra `index.html` en un navegador moderno. Para una experiencia de desarrollo más fiel, sírvala mediante un servidor local estático.
 
-## Probar el despliegue automático
+## Archivos
 
-1. Conecta este repositorio en Hostinger (hPanel → **Avanzado** → **Git**).
-2. Selecciona la rama `main` y deja la ruta de instalación según tu dominio (por ejemplo `public_html` o la carpeta del subdominio).
-3. Activa el **Auto Deployment** o configura el **Webhook** en GitHub.
-4. Para verificar que actualiza solo, cambia `v1.0.0` por `v1.0.1` en `index.html`, haz `git commit` y `git push`.
+- `index.html`: inicio, rutas de acceso, expectativa de TRIUNFADORES y contacto breve.
+- `nosotros.html`: propósito, misión, visión, carrusel de valores y equipo.
+- `comunidad.html`: sistema orbital de comunidades, CTA y voces de comunidad.
+- `talleres.html`: oferta de empleo y emprendimiento, contenidos desplegables, inversión y CTA de inscripción.
+- `ferias.html`: ferias de empleo y emprendimiento con composición visual de apoyo.
+- `triunfadores.html`: profundidad del proyecto de entretenimiento educativo en desarrollo.
+- `sorteos.html`: información de la edición, ruta de participación, transparencia y preguntas frecuentes respondidas.
+- `hablemos.html`: formulario de captación con consentimiento de datos y CTA de WhatsApp.
+- `styles.css`: sistema visual responsive basado en el manual de color, texturas y movimiento con reducción de movimiento respetada.
+- `script.js`: menú móvil accesible, progreso de lectura, apariciones progresivas, carruseles pausables, parallax sutil, CTAs con microinteracción y validación de maqueta del formulario.
+
+## Antes de publicar
+
+1. Reemplace el wordmark tipográfico por el logo oficial vectorial o PNG provisto por CREE. No se debe reconstruir la marca gráfica a partir de texto.
+2. Confirme la razón social, correos, teléfonos, dominio final y enlaces de redes.
+3. Sustituya los bloques visuales de apoyo por fotografías institucionales reales y autorizadas. No represente actividades o participantes inexistentes.
+4. Sustituya todas las muestras de testimonios por testimonios reales, autorizados y verificables.
+5. Valide fechas, facilitadores, precio regular, valor CREE, cupos, modalidad y temarios de cada taller. No mantenga mensajes de disponibilidad si no son reales.
+6. Publique bases oficiales para cualquier actividad promocional antes de activar el beneficio de inscripción. Confirme elegibilidad, vigencia, mecanismo, número de participaciones y forma de consulta.
+7. Conecte el formulario a un CRM o correo seguro; publique una Política de Privacidad real, identifique al responsable de tratamiento y enlace el texto de consentimiento a esa política.
+8. Para Sorteos, confirme autorización aplicable, organizador, premio, valor del boleto, cobertura, horarios, proceso de selección, medios de pago y publicación de resultados. No active pagos ni promociones hasta tener esos datos y bases publicados.
+9. Para TRIUNFADORES, confirme precio final, vigencia de reserva, reversos, entrega y condiciones antes de convertir la solicitud de reserva en cobro.
+10. Agregue URL canónica, imagen Open Graph, términos y condiciones y analítica al publicar en el dominio definitivo.
+11. Ejecute pruebas con teclado, dispositivos móviles y Lighthouse/PageSpeed antes del lanzamiento.
+
+## Nota sobre CTA de WhatsApp
+
+Los botones usan el número que aparece en el sitio público vigente de CREE. Confírmelo antes de desplegar el sitio.
+
+## Fotografías de referencia
+
+La maqueta usa fotos reales de referencia de Unsplash en Talleres y Ferias; deben sustituirse por activos institucionales autorizados antes de publicar.
+
+- Empleo: [Vitaly Gariev](https://unsplash.com/es/fotos/mujer-con-gafas-entrevista-a-un-hombre-en-el-escritorio-de-la-oficina-pg2eJwNVpvY).
+- Emprendimiento: [Vagaro](https://unsplash.com/photos/man-typing-on-a-laptop-at-a-desk-aZJmtOkZhms).
+- Ferias: [Alba Calbetó](https://unsplash.com/photos/three-people-talking-at-an-outdoor-market-ifX2vWSfPfo).
