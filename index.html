@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Página de prueba de CREE para validar el despliegue automático desde GitHub hacia Hostinger." />
+  <title>CREE — Prueba de Despliegue GitHub → Hostinger</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="CREE Inicio">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>CREE</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#flujo">Flujo</a>
+        <a href="#verificacion">Verificación</a>
+        <span class="version-pill" id="deploy-version">v1.0.0</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Despliegue automático listo para probar</span>
+          </div>
+          <h1>
+            Tu pipeline de
+            <span class="accent">GitHub a Hostinger</span>
+            está en línea.
+          </h1>
+          <p class="hero-lead">
+            Landing page estática de prueba (HTML, CSS y JS sin paso de compilación) pensada para confirmar que cada <code>git push</code> se refleje automáticamente en tu servidor de Hostinger.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="test-js-btn">
+              Probar interacción JS
+            </button>
+            <a href="#flujo" class="btn btn-secondary">Ver flujo de despliegue</a>
+          </div>
+          <p class="js-feedback" id="js-feedback" aria-live="polite"></p>
+        </div>
+
+        <aside class="deploy-card" aria-label="Detalles de la versión de prueba">
+          <div class="card-header">
+            <span class="card-title">Estado del despliegue</span>
+            <span class="mono-tag">static</span>
+          </div>
+          <dl class="deploy-meta">
+            <div>
+              <dt>Proyecto</dt>
+              <dd>CREE (Landing de prueba)</dd>
+            </div>
+            <div>
+              <dt>Versión actual</dt>
+              <dd><code>v1.0.0</code></dd>
+            </div>
+            <div>
+              <dt>Mensaje de prueba</dt>
+              <dd id="deploy-message">Primer despliegue inicial desde GitHub.</dd>
+            </div>
+            <div>
+              <dt>Rama esperada</dt>
+              <dd><code>main</code></dd>
+            </div>
+            <div>
+              <dt>Hora del navegador</dt>
+              <dd id="client-time">—</dd>
+            </div>
+          </dl>
+          <p class="card-hint">
+            Tip: para comprobar el auto-despliegue, cambia <code>v1.0.0</code> por <code>v1.0.1</code> en <code>index.html</code>, haz commit y push.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="flujo">
+      <div class="container">
+        <div class="section-head">
+          <h2>Flujo de conexión</h2>
+          <p>Tres pasos simples entre tu carpeta local y el dominio publicado en Hostinger.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Carpeta local</h3>
+            <p>Edita <code>index.html</code>, <code>styles.css</code> o <code>script.js</code> dentro de la carpeta <code>CREE</code> y guarda tus cambios.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Push a GitHub</h3>
+            <p>Registra el cambio con <code>git commit</code> y súbelo a la rama <code>main</code> de tu repositorio en GitHub.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Hostinger</h3>
+            <p>Con Git / Webhook configurado en hPanel, Hostinger descarga el último commit y actualiza el sitio automáticamente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="verificacion">
+      <div class="container check-layout">
+        <div>
+          <h2>Checklist rápido de prueba</h2>
+          <p class="check-intro">
+            Marca cada paso conforme configures la integración para asegurarte de que no falte nada.
+          </p>
+          <button type="button" class="btn btn-ghost" id="reset-checks-btn">Reiniciar checklist</button>
+        </div>
+
+        <ul class="checklist" id="checklist">
+          <li>
+            <label>
+              <input type="checkbox" data-check="repo" />
+              <span>Repositorio creado en GitHub (público o con deploy key).</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" data-check="push" />
+              <span>Primer <code>git push -u origin main</code> completado.</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" data-check="hostinger" />
+              <span>Repositorio conectado en Hostinger (Avanzado → Git).</span>
+            </label>
+          </li>
+          <li>
+            <label>
+              <input type="checkbox" data-check="autodeploy" />
+              <span>Auto-despliegue / Webhook activado y probado con un segundo commit.</span>
+            </label>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> CREE — Entorno de prueba</span>
+      <span class="footer-note">HTML + CSS + JS puro · Sin dependencias de build</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
