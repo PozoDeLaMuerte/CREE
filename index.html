@@ -14,7 +14,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=a4dff094" />
+    <link rel="stylesheet" href="inicio.css?v=aca2e34c" />
+    <script src="inicio.js?v=390816b4" defer></script>
     <script type="application/ld+json">
       {"@context":"https://schema.org","@type":"Organization","name":"CREE TODO ES POSIBLE S.A.S.","alternateName":"CREE","slogan":"Todo es posible","description":"Comunidad de oportunidades orientada a empleo, emprendimiento, formación, desarrollo humano y entretenimiento educativo en Ecuador.","areaServed":"Ecuador"}
     </script>
@@ -24,10 +26,10 @@
     <a class="skip-link" href="#contenido">Ir al contenido principal</a>
     <header class="site-header" data-header>
       <div class="page-shell site-header__inner">
-        <a class="brand" href="index.html" aria-label="CREE, volver al inicio"><span class="brand__word">cree</span><span class="brand__tagline">Todo es posible</span></a>
+        <a class="brand" href="index.html" aria-label="CREE, volver al inicio"><img class="brand__logo" src="assets/cree-logo.png" alt="CREE" width="640" height="186" decoding="async" /><span class="brand__tagline">Todo es posible</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span class="sr-only">Abrir menú</span><span></span><span></span></button>
         <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal" data-menu>
-          <a href="index.html" aria-current="page">Inicio</a><a href="nosotros.html">Nosotros</a><a href="comunidad.html">Comunidad</a><a href="talleres.html">Talleres</a><a href="ferias.html">Ferias</a><a href="sorteos.html">Sorteos</a><a href="triunfadores.html">TRIUNFADORES</a><a class="nav-action" href="hablemos.html">Hablemos</a>
+          <a href="index.html" aria-current="page">Inicio</a><a href="nosotros.html">Nosotros</a><a href="comunidad.html">Comunidad</a><a href="talleres.html">Talleres</a><a href="ferias.html">Ferias</a><a href="sorteos.html">Sorteos</a><!-- <a href="triunfadores.html">TRIUNFADORES</a> --><a class="nav-action" href="hablemos.html">Hablemos</a>
         </nav>
       </div>
     </header>
@@ -38,25 +40,112 @@
             <p class="eyebrow"><span></span> Comunidad de oportunidades</p>
             <h1 id="hero-title">El lugar donde el propósito encuentra un camino.</h1>
             <p class="hero-home__lead">CREE conecta personas con formación, comunidad y oportunidades para aprender, emprender, trabajar, servir y crecer.</p>
-            <div class="button-row"><a class="button button--primary button--pulse" data-magnetic href="talleres.html">Explorar talleres</a><a class="button button--ghost" href="nosotros.html">Conoce más sobre NOSOTROS</a></div>
+            <div class="button-row"><a class="button button--primary button--pulse" data-magnetic href="talleres.html">Explorar talleres</a><a class="button button--ghost" href="nosotros.html">Conoce a CREE</a></div>
           </div>
-          <div class="hero-kinetic reveal" aria-label="CREE: Creatividad, Raíces, Entretenimiento y Edificación">
-            <div class="hero-kinetic__grid" aria-hidden="true"></div><div class="hero-kinetic__orb hero-kinetic__orb--yellow" aria-hidden="true"></div><div class="hero-kinetic__orb hero-kinetic__orb--turquoise" aria-hidden="true"></div>
-            <div class="hero-kinetic__paper"><strong>Todo es posible cuando existe un propósito compartido.</strong><span>La esencia de CREE</span></div>
-            <div class="hero-kinetic__monogram" aria-hidden="true"><span>C</span><span>R</span><span>E</span><span>E</span></div><div class="hero-kinetic__line" aria-hidden="true"></div>
+          <div class="story-photo story-photo--home reveal">
+            <span class="story-photo__grid" aria-hidden="true"></span>
+            <span class="story-photo__arc" aria-hidden="true"></span>
+            <div class="story-photo__square">
+              <img src="assets/inicio-proposito.webp" width="1254" height="1254" fetchpriority="high" alt="Emprendedora con un cuaderno en su espacio de trabajo">
+            </div>
+            <div class="story-photo__circle">
+              <img src="assets/inicio-comunidad.webp" width="1254" height="1254" alt="Dos participantes aprenden juntos frente a un portátil">
+            </div>
+            <div class="story-photo__mark" aria-hidden="true"><span>C</span><span>R</span><span>E</span><span>E</span></div>
           </div>
         </div>
+        <a class="scroll-cue" href="#rutas-title">
+          <span>Ver oportunidades</span>
+          <svg class="scroll-icon" width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m4 4 5 5 5-5"/><path d="m4 10 5 5 5-5"/>
+          </svg>
+        </a>
       </section>
-      <section class="home-statement" aria-label="Declaración institucional"><div class="page-shell home-statement__inner reveal"><p class="home-statement__label">CREE</p><p class="home-statement__text">Conectamos personas con oportunidades <em>para transformar posibilidades en avances reales.</em></p></div></section>
-      <section class="section section--white" aria-labelledby="rutas-title"><div class="page-shell"><div class="section-heading section-heading--split reveal"><div><p class="eyebrow"><span></span> Rutas para avanzar</p><h2 id="rutas-title">Cada camino tiene su propio espacio.</h2></div><p>Explora CREE por temas y llega a información clara, útil y pensada para cada momento.</p></div><div class="route-grid">
-        <a class="route-card reveal" href="talleres.html"><span class="route-card__eyebrow">Formación</span><h3>Aprende y prepárate.</h3><p>Herramientas para empleo y emprendimiento con aplicación real.</p><span class="route-card__line" aria-hidden="true"></span></a>
-        <a class="route-card route-card--yellow reveal" href="ferias.html"><span class="route-card__eyebrow">Oportunidades</span><h3>Participa y hazte visible.</h3><p>Ferias, convocatorias y espacios que acercan talento e ideas.</p><span class="route-card__line" aria-hidden="true"></span></a>
-        <a class="route-card route-card--turquoise reveal" href="sorteos.html"><span class="route-card__eyebrow">Sorteos</span><h3>Participa con transparencia.</h3><p>Conoce las condiciones, etapas y canales oficiales de cada evento.</p><span class="route-card__line" aria-hidden="true"></span></a>
-      </div></div></section>
-      <section class="home-triumph" aria-labelledby="triumph-preview-title"><div class="page-shell home-triumph__layout"><div class="reveal"><p class="eyebrow eyebrow--light"><span></span> Próximamente</p><h2 id="triumph-preview-title">TRIUNFADORES</h2><p>Un juego de mesa en desarrollo para aprender, conversar, liderar y construir en equipo. Una experiencia de entretenimiento educativo con propósito.</p><a class="button button--yellow" href="triunfadores.html">Descubrir el proyecto</a></div><div class="mini-game reveal" aria-hidden="true"><span>TRIUNFA<br />DORES</span><small>JUEGO DE MESA</small></div></div></section>
-      <section class="section home-contact" aria-labelledby="home-contact-title"><div class="page-shell home-contact__card reveal"><div><p class="eyebrow"><span></span> Hablemos</p><h2 id="home-contact-title">Una conversación puede ser el inicio de algo importante.</h2></div><div class="home-contact__actions"><a class="button button--primary button--pulse" data-magnetic href="hablemos.html">Quiero conversar con CREE</a><p>Escríbenos sobre talleres, ferias, comunidad o alianzas.</p></div></div></section>
+      <section class="home-statement" aria-label="Declaración institucional"><div class="page-shell home-statement__inner reveal"><p class="home-statement__label"><img class="brand-mark-logo brand-mark-logo--statement" src="assets/cree-logo-white.png" alt="CREE" width="640" height="186" decoding="async" /></p><p class="home-statement__text">Conectamos personas con oportunidades <em>para transformar posibilidades en avances reales.</em></p></div></section>
+      <section class="home-paths" aria-labelledby="rutas-title">
+        <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+          <symbol id="path-arrow" viewBox="0 0 24 24">
+            <path d="M4 12h16m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </symbol>
+        </svg>
+        <div class="page-shell">
+          <h2 id="rutas-title" class="scroll-target reveal" tabindex="-1">Rutas para avanzar</h2>
+          <div class="path-list">
+            <article class="path-card path-card--formacion reveal">
+              <img src="assets/ruta-formacion.webp" alt="Manos tomando notas junto a un portátil" width="1254" height="1254" loading="lazy" decoding="async">
+              <details>
+                <summary>Formación<span aria-hidden="true"></span></summary>
+                <div class="path-card__body">
+                  <p>Prepara tu próxima entrevista o aprende a organizar las ventas de tu negocio.</p>
+                  <a href="talleres.html">Ver talleres<svg width="18" height="18" aria-hidden="true"><use href="#path-arrow"/></svg></a>
+                </div>
+              </details>
+            </article>
+            <article class="path-card path-card--oportunidades reveal">
+              <img src="assets/ruta-oportunidades.webp" alt="Emprendedora con sus piezas de cerámica" width="1254" height="1254" loading="lazy" decoding="async">
+              <details>
+                <summary>Oportunidades<span aria-hidden="true"></span></summary>
+                <div class="path-card__body">
+                  <p>Conoce empresas que buscan talento y descubre dónde presentar tu emprendimiento.</p>
+                  <a href="ferias.html">Explorar ferias<svg width="18" height="18" aria-hidden="true"><use href="#path-arrow"/></svg></a>
+                </div>
+              </details>
+            </article>
+            <article class="path-card path-card--sorteos reveal">
+              <img src="assets/ruta-sorteos.webp" alt="Dos boletos en una urna transparente" width="1254" height="1254" loading="lazy" decoding="async">
+              <details>
+                <summary>Sorteos<span aria-hidden="true"></span></summary>
+                <div class="path-card__body">
+                  <p>Consulta las fechas, revisa las bases y sigue los pasos para verificar tu boleto.</p>
+                  <a href="sorteos.html#participar">Cómo participar<svg width="18" height="18" aria-hidden="true"><use href="#path-arrow"/></svg></a>
+                </div>
+              </details>
+            </article>
+          </div>
+          <footer class="paths-footer reveal">
+            <h3>¿Qué te gustaría aprender?</h3>
+            <a href="talleres.html" class="button button--yellow">Quiero conocer más acerca de los talleres<svg width="20" height="20" aria-hidden="true"><use href="#path-arrow"/></svg></a>
+          </footer>
+        </div>
+      </section>
+      <!-- Oculto temporalmente hasta el lanzamiento de TRIUNFADORES: <section class="home-triumph" aria-labelledby="triumph-preview-title"><div class="page-shell home-triumph__layout"><div class="reveal"><p class="eyebrow eyebrow--light"><span></span> Próximamente</p><h2 id="triumph-preview-title">TRIUNFADORES</h2><p>Un juego de mesa en desarrollo para aprender, conversar, liderar y construir en equipo. Una experiencia de entretenimiento educativo con propósito.</p><a class="button button--yellow" href="triunfadores.html">Descubrir el proyecto</a></div><div class="mini-game reveal" aria-hidden="true"><span>TRIUNFA<br />DORES</span><small>JUEGO DE MESA</small></div></div></section> -->
     </main>
-    <footer class="site-footer"><div class="page-shell site-footer__top"><a class="brand brand--footer" href="index.html" aria-label="CREE, volver al inicio"><span class="brand__word">cree</span><span class="brand__tagline">Todo es posible</span></a><p>Comunidad, formación, oportunidades y propósito.</p></div><div class="page-shell site-footer__bottom"><p>© <span data-current-year></span> CREE TODO ES POSIBLE S.A.S. <span class="footer-note">Razón social y datos legales por confirmar antes de publicación.</span></p><div><a href="hablemos.html">Contacto</a><a href="talleres.html#bases-promocionales">Bases promocionales</a></div></div></footer>
-    <script src="script.js" defer></script>
+    <footer class="site-footer" id="contactos">
+      <div class="page-shell site-footer__top">
+        <div class="site-footer__identity">
+          <a class="brand brand--footer" href="index.html" aria-label="CREE, volver al inicio">
+            <img class="brand__logo brand__logo--white" src="assets/cree-logo-white.png" alt="CREE" width="640" height="186" decoding="async" />
+            <span class="brand__tagline">Todo es posible</span>
+          </a>
+          <p>Comunidad, formación, oportunidades y propósito.</p>
+        </div>
+        <address class="site-footer__contacts" aria-label="Contacto de CREE">
+          <a class="footer-detail footer-detail--email" href="mailto:info@cree.com.ec">
+            <span>Correo electrónico</span>
+            <strong>info@cree.com.ec</strong>
+          </a>
+          <a class="footer-detail footer-detail--whatsapp" href="https://wa.me/593983097885" target="_blank" rel="noopener noreferrer">
+            <span>WhatsApp</span>
+            <strong>098 309 78 85</strong>
+          </a>
+          <a class="footer-detail footer-detail--phone" href="tel:+59322022100">
+            <span>Teléfono</span>
+            <strong>02-2022100</strong>
+          </a>
+          <div class="footer-detail footer-detail--hours">
+            <span>Horario de atención</span>
+            <strong>De <time datetime="08:00">08:00</time> a <time datetime="17:00">17:00</time></strong>
+          </div>
+        </address>
+      </div>
+      <div class="page-shell site-footer__bottom">
+        <p>© <span data-current-year></span> CREE TODO ES POSIBLE S.A.S.</p>
+        <div>
+          <a href="hablemos.html">Contacto</a>
+          <a href="talleres.html#bases-promocionales">Bases promocionales</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js?v=3d15b951" defer></script>
   </body>
 </html>

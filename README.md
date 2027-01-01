@@ -8,8 +8,8 @@ Abra `index.html` en un navegador moderno. Para una experiencia de desarrollo m�
 
 ## Archivos
 
-- `index.html`: inicio, rutas de acceso, expectativa de TRIUNFADORES y contacto breve.
-- `nosotros.html`: propósito, misión, visión, carrusel de valores y equipo.
+- La portada usa index.html, inicio.css e inicio.js para mostrar imágenes, rutas desplegables y el acceso a talleres.
+- `nosotros.html`: propósito, misión, visión, tarjetas de valores y equipo.
 - `comunidad.html`: sistema orbital de comunidades, CTA y voces de comunidad.
 - `talleres.html`: oferta de empleo y emprendimiento, contenidos desplegables, inversión y CTA de inscripción.
 - `ferias.html`: ferias de empleo y emprendimiento con composición visual de apoyo.
@@ -37,10 +37,8 @@ Abra `index.html` en un navegador moderno. Para una experiencia de desarrollo m�
 
 Los botones usan el número que aparece en el sitio público vigente de CREE. Confírmelo antes de desplegar el sitio.
 
-## Fotografías de referencia
+## Imágenes de la web
 
-La maqueta usa fotos reales de referencia de Unsplash en Talleres y Ferias; deben sustituirse por activos institucionales autorizados antes de publicar.
+Las diez imágenes de Inicio, Nosotros, Talleres y Ferias son ilustraciones fotográficas generadas para el diseño, exportadas en WebP y servidas desde la carpeta local assets. No acreditan la identidad de participantes o integrantes, la celebración de eventos ni la entrega de premios.
 
-- Empleo: [Vitaly Gariev](https://unsplash.com/es/fotos/mujer-con-gafas-entrevista-a-un-hombre-en-el-escritorio-de-la-oficina-pg2eJwNVpvY).
-- Emprendimiento: [Vagaro](https://unsplash.com/photos/man-typing-on-a-laptop-at-a-desk-aZJmtOkZhms).
-- Ferias: [Alba Calbetó](https://unsplash.com/photos/three-people-talking-at-an-outdoor-market-ifX2vWSfPfo).
+Para añadir retratos autorizados en nosotros.html, sustituir las rutas de vanessa-proano.svg, christian-freire.svg y priscila-proano.svg por las imágenes correspondientes dentro de team-card__photo. Se recomienda un encuadre vertical con espacio sobre la cabeza. Para renovar las imágenes, conservar las proporciones o comprobar los encuadres de escritorio y móvil, incluidos los temarios abiertos y cerrados.

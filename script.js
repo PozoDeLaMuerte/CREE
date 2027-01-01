@@ -36,19 +36,31 @@ window.addEventListener("scroll", updateScrollState, { passive: true });
 updateScrollState();
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const revealItems = document.querySelectorAll(".reveal");
-if (reducedMotion || !("IntersectionObserver" in window)) {
-  revealItems.forEach((element) => element.classList.add("is-visible"));
-} else {
-  const observer = new IntersectionObserver((entries, activeObserver) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        activeObserver.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-  revealItems.forEach((element) => observer.observe(element));
+// Solo se ocultan los bloques que puede observar el navegador.
+if (!reducedMotion && "IntersectionObserver" in window) {
+  const blocks = document.querySelectorAll([
+    "main .reveal", "main section > .scroll-cue", ".routes > div", ".groups .page-shell > :not(.choices)", ".choices > article",
+    ".home-contact__card", ".workshops-intro", ".workshop-stack > article",
+    ".enrollment-benefit", ".workshop-conditions", ".site-footer__top > *", ".site-footer__bottom"
+  ].join(", "));
+  // Conserva el orden visual al entrar varios elementos de una misma fila.
+  const observer = new IntersectionObserver((entries) => {
+    const order = new Map();
+    for (const { target, isIntersecting } of entries) {
+      if (!isIntersecting) continue;
+      const group = target.parentElement;
+      const index = order.get(group) || 0;
+      order.set(group, index + 1);
+      target.style.setProperty("--arrival-delay", Math.min(index, 3) * 85 + "ms");
+      target.dataset.arrival = "in";
+      observer.unobserve(target);
+    }
+  }, { rootMargin: "0px 0px -12px 0px" });
+  blocks.forEach((block) => {
+    if (block.parentElement.closest("[data-arrival]")) return;
+    block.dataset.arrival = "waiting";
+    observer.observe(block);
+  });
 }
 
 document.querySelectorAll("[data-carousel]").forEach((carousel) => {
@@ -144,3 +156,56 @@ contactForm?.addEventListener("submit", (event) => {
 
 const yearTarget = document.querySelector("[data-current-year]");
 if (yearTarget) yearTarget.textContent = new Date().getFullYear();
+
+document.querySelectorAll("[data-flip-card]").forEach((card) => {
+  const toggleFlip = () => {
+    const flipped = card.classList.toggle("is-flipped");
+    card.setAttribute("aria-pressed", String(flipped));
+  };
+  card.addEventListener("click", toggleFlip);
+  card.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggleFlip();
+    }
+  });
+});
+
+// Talleres y Ferias ya tienen su propia lluvia de estrellas.
+const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
+function setupStarFields() {
+  if (motionPreference.matches || !("IntersectionObserver" in window)) return;
+  if (document.querySelector(".fair-sky, .workshop-lights")) return;
+  const sections = document.querySelectorAll("main > section");
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      entry.target.classList.toggle("stars-visible", entry.isIntersecting);
+    }
+  });
+  for (const section of sections) {
+    const layer = document.createElement("div");
+    layer.className = "star-field";
+    layer.setAttribute("aria-hidden", "true");
+    const count = section.matches(".hero-home, .home-statement") ? 12 : 6;
+    for (let i = 0; i < count; i++) {
+      const star = document.createElement("i");
+      star.style.setProperty("--start", -(Math.random() * 12).toFixed(2) + "s");
+      layer.append(star);
+    }
+    section.classList.add("star-background");
+    section.append(layer);
+    observer.observe(section);
+  }
+  return () => {
+    observer.disconnect();
+    for (const section of sections) {
+      section.querySelector(".star-field")?.remove();
+      section.classList.remove("stars-visible", "star-background");
+    }
+  };
+}
+let clearStarFields = setupStarFields();
+motionPreference.addEventListener("change", () => {
+  clearStarFields?.();
+  clearStarFields = setupStarFields();
+});
