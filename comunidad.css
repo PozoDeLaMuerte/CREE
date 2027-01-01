@@ -1,0 +1,64 @@
+html { scroll-behavior: smooth; }
+#grupos, .choices article { scroll-margin-top: 7.5rem; }
+.routes, .choices { display:grid; gap:clamp(1rem,2vw,2rem); }
+.routes { grid-template-columns: minmax(0,45fr) minmax(0,55fr); align-items:center; }
+.routes h2 span { color:var(--turquoise); }
+.routes h2 + p, .groups h2 + p { margin:1.25rem 0 2rem; font-size:clamp(1rem,1.4vw,1.18rem); color:var(--night-light); }
+.wheel { position:relative; width:min(100%,35rem); aspect-ratio:1; margin:auto; }
+.hub, .ring, .ring a, .motion { position:absolute; border-radius:50%; }
+.hub { inset:34%; display:grid; place-items:center; background:var(--turquoise); }
+.hub img { width:77%; height:auto; }
+.ring { inset:11%; border:1px solid #badbd8; }
+.ring a { width:26%; aspect-ratio:1; translate:-50% -50%; }
+.ring img { display:block; width:100%; height:auto; transition:transform .22s; }
+.ring a:is(:hover,:focus-visible) img { transform:scale(1.06); }
+/* Both animations share a clock and pause together. */
+@keyframes revolution { to {transform:rotate(360deg)} }
+.ready .ring, .ready .ring a { animation:revolution 50s linear infinite; animation-play-state:var(--motion,running); }
+.ready .ring a { animation-direction:reverse; }
+.paused, .ring:focus-within { --motion:paused; }
+@media (hover:hover) { .ring:has(a:hover) { --motion:paused; } }
+.motion { bottom:0; right:0; width:44px; height:44px; background:white; border:1px solid #badbd8; color:var(--turquoise-deep); cursor:pointer; }
+.motion::before { content:""; display:block; width:11px; height:14px; margin:auto; border-inline:4px solid; }
+.paused .motion::before { width:0; height:0; border:7px solid transparent; border-left:11px solid; translate:5px; }
+.groups { background:var(--ivory); }
+.choices { grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:3rem; }
+.choices article { display:flex; flex-direction:column; padding:clamp(1.25rem,2vw,2rem); background:white; border:1px solid var(--line); border-radius:var(--radius); }
+.choices img { width:clamp(6rem,9vw,8rem); height:auto; margin-bottom:1.4rem; }
+.choices small { display:block; margin-bottom:.85rem; font-size:.73rem; text-transform:uppercase; letter-spacing:.09em; font-weight:800; }
+.choices small::before { content:""; display:inline-block; width:.72rem; height:.72rem; border-radius:50%; margin-right:.5rem; background:var(--accent); }
+.choices h3 { margin:0; color:var(--night); font-size:clamp(1.35rem,1.86vw,1.65rem); line-height:1.14; letter-spacing:-.035em; text-wrap:balance; }
+.choices p { margin:1rem 0 1.65rem; color:var(--night-light); line-height:1.55; }
+.choices .button { margin-top:auto; width:100%; padding:.8rem; gap:.5rem; text-align:center; font-size:.86rem; white-space:normal; }
+.choices svg { flex:none; }
+.choices .pending { color:var(--night-light); background:#edf2f2; cursor:default; box-shadow:none; transform:none; }
+.choices article:target { border-color:var(--turquoise); }
+.choices article:focus { outline:none; }
+:is(.wheel,.choices,.routes) :focus-visible { outline:3px solid var(--night); outline-offset:4px; }
+@media(max-width:1000px) {
+  .choices { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:800px) {
+  .routes { grid-template-columns:100%; gap:2.5rem; }
+  .wheel { max-width:27rem; }
+  .section { padding-block:3.75rem; }
+}
+@media(max-width:640px) {
+  .choices { grid-template-columns:100%; margin-top:2rem; }
+  .choices img { width:6.5rem; }
+  .home-contact__actions .button { white-space:normal; text-align:center; }
+  .page-hero h1 { font-size:clamp(1.95rem,8.8vw,3rem); }
+  .section h2 { font-size:clamp(1.85rem,8vw,3rem); }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .ready .ring, .ready .ring a { animation:none!important; }
+  .motion { display:none; }
+}
+/* Contain the rotating square, leaving room for the focus outline. */
+.routes { overflow:clip; overflow-clip-margin:14px; }
+section[aria-labelledby="ecosystem-title"] { overflow:clip; }
+.choices .button { position:relative; }
+@media(max-width:400px) {
+  .choices .button { font-size:.81rem; padding-inline:.5rem; gap:.35rem; }
+}
