@@ -1,44 +1,52 @@
-# CREE - sitio institucional multipágina
+# CREE | Web
 
-Esta entrega es una maqueta estática, responsive y multipágina con HTML, CSS y JavaScript sin dependencias de interfaz. Se diseñó como base para la futura web institucional de CREE.
+**Versión 1.0.0 · 2027**
 
-## Abrir la web
+Repositorio oficial para el desarrollo, mantenimiento y actualización de la plataforma web CREE.
 
-Abra `index.html` en un navegador moderno. Para una experiencia de desarrollo más fiel, sírvala mediante un servidor local estático.
+## Descripción
 
-## Archivos
+Proyecto web multipágina con arquitectura estática, diseño adaptable y componentes reutilizables, desarrollado para ofrecer una experiencia digital consistente, funcional y accesible.
 
-- La portada usa index.html, inicio.css e inicio.js para mostrar imágenes, rutas desplegables y el acceso a talleres.
-- `nosotros.html`: propósito, misión, visión, tarjetas de valores y equipo.
-- `comunidad.html`: sistema orbital de comunidades, CTA y voces de comunidad.
-- `talleres.html`: oferta de empleo y emprendimiento, contenidos desplegables, inversión y CTA de inscripción.
-- `ferias.html`: ferias de empleo y emprendimiento con composición visual de apoyo.
-- `triunfadores.html`: profundidad del proyecto de entretenimiento educativo en desarrollo.
-- `sorteos.html`: información de la edición, ruta de participación, transparencia y preguntas frecuentes respondidas.
-- `hablemos.html`: formulario de captación con consentimiento de datos y CTA de WhatsApp.
-- `styles.css`: sistema visual responsive basado en el manual de color, texturas y movimiento con reducción de movimiento respetada.
-- `script.js`: menú móvil accesible, progreso de lectura, apariciones progresivas, carruseles pausables, parallax sutil, CTAs con microinteracción y validación de maqueta del formulario.
+## Tecnologías
 
-## Antes de publicar
+- HTML5
+- CSS3
+- JavaScript
+- SVG, WebP y PNG
 
-1. Reemplace el wordmark tipográfico por el logo oficial vectorial o PNG provisto por CREE. No se debe reconstruir la marca gráfica a partir de texto.
-2. Confirme la razón social, correos, teléfonos, dominio final y enlaces de redes.
-3. Sustituya los bloques visuales de apoyo por fotografías institucionales reales y autorizadas. No represente actividades o participantes inexistentes.
-4. Sustituya todas las muestras de testimonios por testimonios reales, autorizados y verificables.
-5. Valide fechas, facilitadores, precio regular, valor CREE, cupos, modalidad y temarios de cada taller. No mantenga mensajes de disponibilidad si no son reales.
-6. Publique bases oficiales para cualquier actividad promocional antes de activar el beneficio de inscripción. Confirme elegibilidad, vigencia, mecanismo, número de participaciones y forma de consulta.
-7. Conecte el formulario a un CRM o correo seguro; publique una Política de Privacidad real, identifique al responsable de tratamiento y enlace el texto de consentimiento a esa política.
-8. Para Sorteos, confirme autorización aplicable, organizador, premio, valor del boleto, cobertura, horarios, proceso de selección, medios de pago y publicación de resultados. No active pagos ni promociones hasta tener esos datos y bases publicados.
-9. Para TRIUNFADORES, confirme precio final, vigencia de reserva, reversos, entrega y condiciones antes de convertir la solicitud de reserva en cobro.
-10. Agregue URL canónica, imagen Open Graph, términos y condiciones y analítica al publicar en el dominio definitivo.
-11. Ejecute pruebas con teclado, dispositivos móviles y Lighthouse/PageSpeed antes del lanzamiento.
+## Arquitectura
 
-## Nota sobre CTA de WhatsApp
+El proyecto cuenta con una estructura modular que facilita el mantenimiento de sus páginas, componentes, estilos y recursos digitales.
 
-Los botones usan el número que aparece en el sitio público vigente de CREE. Confírmelo antes de desplegar el sitio.
+## Ejecución local
 
-## Imágenes de la web
+Desde el directorio principal del proyecto, ejecutar:
 
-Las diez imágenes de Inicio, Nosotros, Talleres y Ferias son ilustraciones fotográficas generadas para el diseño, exportadas en WebP y servidas desde la carpeta local assets. No acreditan la identidad de participantes o integrantes, la celebración de eventos ni la entrega de premios.
+```bash
+python -m http.server 8179
+```
 
-Para añadir retratos autorizados en nosotros.html, sustituir las rutas de vanessa-proano.svg, christian-freire.svg y priscila-proano.svg por las imágenes correspondientes dentro de team-card__photo. Se recomienda un encuadre vertical con espacio sobre la cabeza. Para renovar las imágenes, conservar las proporciones o comprobar los encuadres de escritorio y móvil, incluidos los temarios abiertos y cerrados.
+Acceder mediante el navegador a `http://localhost:8179`.
+
+No requiere compilación ni instalación de dependencias adicionales de interfaz.
+
+## Control de versiones
+
+El proyecto utiliza Git para la gestión y trazabilidad de sus actualizaciones, bajo un esquema de versionamiento semántico.
+
+## Despliegue
+
+Compatible con entornos de alojamiento web estático.
+
+## Mantenimiento
+
+Las actualizaciones deberán preservar la integridad del proyecto, su identidad visual, compatibilidad, rendimiento y funcionamiento.
+
+## Derechos y uso
+
+Proyecto de uso institucional. La utilización, reproducción o distribución de sus contenidos, identidad visual y recursos está sujeta a las autorizaciones y derechos correspondientes.
+
+---
+
+**CREE © 2027**
